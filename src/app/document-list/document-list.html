@@ -1,0 +1,13 @@
+<div [hidden]="loggedIn()" class="wrapper">
+    <div class="main">
+        @if(loggedIn() && !showCreateDoc()){
+            <h2>Docs</h2>
+            <button (click)="openDoc(id)">Open document</button>
+            <button (click)="openCreateDoc()">Create document</button>
+        }
+        @if (showCreateDoc()) {
+            <input (input)="getDocTitle($event)" placeholder="Enter document's name">
+            <button (click)="createDoc(title)">Create document</button>
+        }
+    </div>
+</div>

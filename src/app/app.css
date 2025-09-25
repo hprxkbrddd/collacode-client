@@ -1,0 +1,9 @@
+/* .main{
+    background-color: aqua;
+} */
+
+.element{
+    min-width: 300px;
+    min-height: 100px;
+    background-color: antiquewhite;
+}
